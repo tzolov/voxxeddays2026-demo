@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1170" width="1800" height="1170" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1900 1170" width="1900" height="1170" role="img" aria-labelledby="t d">
 <title id="t">The harness is stateless. The session holds the state.</title>
 <desc id="d">The agentic loop of the bank agent demo: the LLM and the tools, run by the ChatClient and its advisor chain. The harness keeps no state between calls; any process can run it with only the session id. The session, an event log in the database, holds the conversation as MESSAGE events, written by the Spring AI SessionMemoryAdvisor, and the agent's state as TURN events, written by the TurnStatusAdvisor of Spring AI Session Extensions. Process 1 parks the turn on a tool call that needs confirmation and exits; process 2 reads the log and resumes it.</desc>
 <style>
@@ -6,12 +6,12 @@
 text { font-family: 'ComfortaaEmbedded', 'Comfortaa', 'Arial Rounded MT Bold', 'Helvetica Neue', sans-serif; }
 .mono { font-family: 'SF Mono', Menlo, Consolas, monospace; }
 </style>
-<rect width="1800" height="1170" fill="#F3F5EF"/>
+<rect width="1900" height="1170" fill="#F3F5EF"/>
 
-<text x="900.0" y="74" font-size="46" fill="#4A7FE8" text-anchor="middle" font-weight="500" >The harness is stateless. The session holds the state.</text>
-<rect x="86" y="166" width="920" height="900" rx="36" fill="#F3F5EF" stroke="#3D7BF0" stroke-opacity="0.18" stroke-width="4"/>
-<rect x="68" y="148" width="920" height="900" rx="36" fill="#F3F5EF" stroke="#3D7BF0" stroke-opacity="0.35" stroke-width="4"/>
-<rect x="50" y="130" width="920" height="900" rx="36" fill="#F3F5EF" stroke="#3D7BF0" stroke-width="4"/>
+<text x="950.0" y="74" font-size="46" fill="#4A7FE8" text-anchor="middle" font-weight="500" >The harness is stateless. The session holds the state.</text>
+<rect x="86" y="166" width="1020" height="900" rx="36" fill="#F3F5EF" stroke="#3D7BF0" stroke-opacity="0.18" stroke-width="4"/>
+<rect x="68" y="148" width="1020" height="900" rx="36" fill="#F3F5EF" stroke="#3D7BF0" stroke-opacity="0.35" stroke-width="4"/>
+<rect x="50" y="130" width="1020" height="900" rx="36" fill="#F3F5EF" stroke="#3D7BF0" stroke-width="4"/>
 <text x="90" y="194" font-size="42" fill="#4A7FE8" text-anchor="start" font-weight="700" >Harness</text>
 <rect x="282" y="158" width="170" height="48" rx="24" fill="#F5BD14"/>
 <text x="367" y="191" font-size="26" fill="#FFFFFF" text-anchor="middle" font-weight="700" >stateless</text>
@@ -33,81 +33,86 @@ text { font-family: 'ComfortaaEmbedded', 'Comfortaa', 'Arial Rounded MT Bold', '
 <text x="470" y="842" font-size="50" fill="#FFFFFF" text-anchor="middle" font-weight="600" >Body</text>
 <text x="470" y="898" font-size="44" fill="#FFFFFF" text-anchor="middle" font-weight="500" >(Tools)</text>
 <text x="470" y="965" font-size="21" fill="#4A7FE8" text-anchor="middle" font-weight="400" >AccountService · MortgageService · MCP · Skills</text>
-<rect x="320" y="557" width="300" height="116" rx="22" fill="none" stroke="#97A097" stroke-width="3" stroke-dasharray="12 10"/>
-<text x="470" y="611" font-size="40" fill="#97A097" text-anchor="middle" font-weight="600" >no state</text>
-<text x="470" y="649" font-size="22" fill="#97A097" text-anchor="middle" font-weight="500" >between calls</text>
 <text x="74" y="453" font-size="32" fill="#4A7FE8" text-anchor="start" font-weight="500" >Goal</text>
 <text x="74" y="491" font-size="32" fill="#4A7FE8" text-anchor="start" font-weight="500" >achieved?</text>
 <text x="76" y="697" font-size="24" fill="#4A7FE8" text-anchor="start" font-weight="400" >reply</text>
-<text x="745" y="581" font-size="46" fill="#F5BD14" text-anchor="start" font-weight="600" >Agentic</text>
-<text x="745" y="635" font-size="46" fill="#F5BD14" text-anchor="start" font-weight="600" >Loop</text>
-<rect x="740" y="659" width="222" height="52" rx="26" fill="#3D7BF0"/>
-<text x="851.0" y="692" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="700" >ToolCallingAdvisor</text>
-<text x="851.0" y="737" font-size="17" fill="#4A7FE8" text-anchor="middle" font-weight="500" >runs the tool rounds</text>
-<text x="821.0" y="286" font-size="17" fill="#4E8A45" text-anchor="middle" font-weight="500" >every model round</text>
-<rect x="690" y="300" width="262" height="52" rx="26" fill="#6AA960"/>
-<text x="821.0" y="333" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="700" >SessionMemoryAdvisor</text>
-<rect x="690" y="378" width="262" height="52" rx="26" fill="none" stroke="#97A097" stroke-width="2.5" stroke-dasharray="9 7"/>
-<text x="821.0" y="411" font-size="19" fill="#97A097" text-anchor="middle" font-weight="700" >other advisors …</text>
-<rect x="690" y="818" width="262" height="52" rx="26" fill="#F5BD14"/>
-<text x="821.0" y="851" font-size="19" fill="#4A3B00" text-anchor="middle" font-weight="700" >TurnStatusAdvisor</text>
-<text x="821.0" y="896" font-size="17" fill="#B8890A" text-anchor="middle" font-weight="500" >once per call</text>
-<rect x="1150" y="130" width="600" height="770" rx="36" fill="none" stroke="#3D7BF0" stroke-width="4"/>
-<text x="1190" y="194" font-size="42" fill="#4A7FE8" text-anchor="start" font-weight="700" >Session</text>
-<rect x="1382" y="158" width="150" height="48" rx="24" fill="#6AA960"/>
-<text x="1457" y="191" font-size="26" fill="#FFFFFF" text-anchor="middle" font-weight="700" >stateful</text>
-<text x="1190" y="234" font-size="24" fill="#4A7FE8" text-anchor="start" font-weight="400" >one event log per sessionId</text>
-<path d="M994 315.0 H1108 V300.0 L1142 326.0 L1108 352.0 V337.0 H994 V352.0 L960 326.0 L994 300.0 Z" fill="#6AA960" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
-<text x="1051.0" y="288.0" font-size="18" fill="#4E8A45" text-anchor="middle" font-weight="700" stroke="#F3F5EF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">messages</text>
-<text x="1051.0" y="378.0" font-size="15" fill="#4E8A45" text-anchor="middle" font-weight="600" stroke="#F3F5EF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">history in · replies out</text>
-<path d="M994 833.0 H1108 V818.0 L1142 844.0 L1108 870.0 V855.0 H994 V870.0 L960 844.0 L994 818.0 Z" fill="#F5BD14" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
-<text x="1051.0" y="806.0" font-size="18" fill="#B8890A" text-anchor="middle" font-weight="700" stroke="#F3F5EF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">turn state</text>
-<text x="1051.0" y="896.0" font-size="15" fill="#B8890A" text-anchor="middle" font-weight="600" stroke="#F3F5EF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">start · park · resume</text>
-<text x="1194" y="288" font-size="18" fill="#4A7FE8" text-anchor="start" font-weight="500" >···  earlier turns</text>
-<rect x="1178" y="306" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
-<text x="1194" y="334" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.STATUS</text>
-<text x="1340" y="335" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >RUNNING</text>
-<rect x="1178" y="358" width="544" height="44" rx="12" fill="#FFFFFF" stroke="#6AA960" stroke-width="2"/>
-<text x="1194" y="386" font-size="15" fill="#4E8A45" text-anchor="start" font-weight="700" class="mono" >MESSAGE</text>
-<text x="1340" y="387" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >user: “Please collect it today.”</text>
-<rect x="1178" y="410" width="544" height="44" rx="12" fill="#FFFFFF" stroke="#6AA960" stroke-width="2"/>
-<text x="1194" y="438" font-size="15" fill="#4E8A45" text-anchor="start" font-weight="700" class="mono" >MESSAGE</text>
-<text x="1340" y="439" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >calls retryMortgagePaymentNow</text>
-<rect x="1178" y="462" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
-<text x="1194" y="490" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.QUESTION</text>
-<text x="1340" y="491" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >toolConfirmation</text>
-<rect x="1178" y="514" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
-<text x="1194" y="542" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.STATUS</text>
-<text x="1340" y="543" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >IDLE · REQUIRES_ACTION</text>
-<rect x="1614" y="522" width="96" height="28" rx="14" fill="#F5BD14"/>
-<text x="1662" y="542" font-size="16" fill="#4A3B00" text-anchor="middle" font-weight="700" >parked</text>
-<line x1="1178" y1="578" x2="1722" y2="578" stroke="#3D7BF0" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="8 7"/>
-<rect x="1245.0" y="564" width="410" height="28" fill="#F3F5EF"/>
-<text x="1450.0" y="585" font-size="18" fill="#4A7FE8" text-anchor="middle" font-weight="600" >process 1 exits   ·   process 2 resumes</text>
-<rect x="1178" y="602" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
-<text x="1194" y="630" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.ANSWER</text>
-<text x="1340" y="631" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >approver: allowed</text>
-<rect x="1178" y="654" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
-<text x="1194" y="682" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.STATUS</text>
-<text x="1340" y="683" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >RUNNING</text>
-<rect x="1178" y="706" width="544" height="44" rx="12" fill="#FFFFFF" stroke="#6AA960" stroke-width="2"/>
-<text x="1194" y="734" font-size="15" fill="#4E8A45" text-anchor="start" font-weight="700" class="mono" >MESSAGE</text>
-<text x="1340" y="735" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >tool: “Collected CHF 1450.00 …”</text>
-<rect x="1178" y="758" width="544" height="44" rx="12" fill="#FFFFFF" stroke="#6AA960" stroke-width="2"/>
-<text x="1194" y="786" font-size="15" fill="#4E8A45" text-anchor="start" font-weight="700" class="mono" >MESSAGE</text>
-<text x="1340" y="787" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >assistant: “Anna, I collected …”</text>
-<rect x="1178" y="810" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
-<text x="1194" y="838" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.STATUS</text>
-<text x="1340" y="839" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >IDLE · END_TURN</text>
-<path d="M1450.0 900 V946" stroke="#3D7BF0" stroke-width="4"/>
-<path d="M1285.0 950 V1042 A165.0 20 0 0 0 1615.0 1042 V950 Z" fill="#3D7BF0"/>
-<ellipse cx="1450.0" cy="950" rx="165.0" ry="20" fill="#6E9CF5"/>
-<text x="1450.0" y="1002" font-size="26" fill="#FFFFFF" text-anchor="middle" font-weight="700" >SessionRepository</text>
-<text x="1450.0" y="1036" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="400" >JDBC (H2 here) · Kafka · …</text>
+<text x="470" y="609" font-size="50" fill="#F5BD14" text-anchor="middle" font-weight="600" >Agentic</text>
+<text x="470" y="667" font-size="50" fill="#F5BD14" text-anchor="middle" font-weight="600" >Loop</text>
+<rect x="750" y="325.0" width="290" height="580" rx="30" fill="#E8EFFC" stroke="#3D7BF0" stroke-width="2.5"/>
+<text x="774" y="371.0" font-size="24" fill="#4A7FE8" text-anchor="start" font-weight="700" >Advisor chain</text>
+<rect x="764" y="405.0" width="262" height="52" rx="26" fill="#F5BD14"/>
+<text x="895.0" y="438.0" font-size="19" fill="#4A3B00" text-anchor="middle" font-weight="700" >TurnStatusAdvisor</text>
+<text x="895.0" y="481.0" font-size="17" fill="#B8890A" text-anchor="middle" font-weight="500" >once per call</text>
+<path d="M895.0 497.0 V527.0" stroke="#3D7BF0" stroke-width="3" stroke-opacity="0.7"/>
+<path d="M887.0 525.0 L895.0 537.0 L903.0 525.0 Z" fill="#3D7BF0" fill-opacity="0.7"/>
+<rect x="764" y="545.0" width="262" height="52" rx="26" fill="#3D7BF0"/>
+<text x="895.0" y="578.0" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="700" >ToolCallingAdvisor</text>
+<text x="895.0" y="621.0" font-size="17" fill="#4A7FE8" text-anchor="middle" font-weight="500" >runs the tool rounds</text>
+<path d="M895.0 637.0 V667.0" stroke="#3D7BF0" stroke-width="3" stroke-opacity="0.7"/>
+<path d="M887.0 665.0 L895.0 677.0 L903.0 665.0 Z" fill="#3D7BF0" fill-opacity="0.7"/>
+<rect x="764" y="685.0" width="262" height="52" rx="26" fill="#6AA960"/>
+<text x="895.0" y="718.0" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="700" >SessionMemoryAdvisor</text>
+<text x="895.0" y="761.0" font-size="17" fill="#4E8A45" text-anchor="middle" font-weight="500" >every model round</text>
+<path d="M895.0 777.0 V807.0" stroke="#3D7BF0" stroke-width="3" stroke-opacity="0.7"/>
+<path d="M887.0 805.0 L895.0 817.0 L903.0 805.0 Z" fill="#3D7BF0" fill-opacity="0.7"/>
+<rect x="764" y="825.0" width="262" height="52" rx="26" fill="none" stroke="#97A097" stroke-width="2.5" stroke-dasharray="9 7"/>
+<text x="895.0" y="858.0" font-size="19" fill="#97A097" text-anchor="middle" font-weight="700" >other advisors …</text>
+<rect x="1250" y="130" width="600" height="770" rx="36" fill="none" stroke="#3D7BF0" stroke-width="4"/>
+<text x="1290" y="194" font-size="42" fill="#4A7FE8" text-anchor="start" font-weight="700" >Session</text>
+<rect x="1482" y="158" width="150" height="48" rx="24" fill="#6AA960"/>
+<text x="1557" y="191" font-size="26" fill="#FFFFFF" text-anchor="middle" font-weight="700" >stateful</text>
+<text x="1290" y="234" font-size="24" fill="#4A7FE8" text-anchor="start" font-weight="400" >one event log per sessionId</text>
+<path d="M1068 700.0 H1208 V685.0 L1242 711.0 L1208 737.0 V722.0 H1068 V737.0 L1034 711.0 L1068 685.0 Z" fill="#6AA960" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+<text x="1138.0" y="673.0" font-size="18" fill="#4E8A45" text-anchor="middle" font-weight="700" stroke="#F3F5EF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">messages</text>
+<text x="1138.0" y="763.0" font-size="15" fill="#4E8A45" text-anchor="middle" font-weight="600" stroke="#F3F5EF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">history in · replies out</text>
+<path d="M1068 420.0 H1208 V405.0 L1242 431.0 L1208 457.0 V442.0 H1068 V457.0 L1034 431.0 L1068 405.0 Z" fill="#F5BD14" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+<text x="1138.0" y="393.0" font-size="18" fill="#B8890A" text-anchor="middle" font-weight="700" stroke="#F3F5EF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">turn state</text>
+<text x="1138.0" y="483.0" font-size="15" fill="#B8890A" text-anchor="middle" font-weight="600" stroke="#F3F5EF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">start · park · resume</text>
+<text x="1294" y="288" font-size="18" fill="#4A7FE8" text-anchor="start" font-weight="500" >···  earlier turns</text>
+<rect x="1278" y="306" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
+<text x="1294" y="334" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.STATUS</text>
+<text x="1440" y="335" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >RUNNING</text>
+<rect x="1278" y="358" width="544" height="44" rx="12" fill="#FFFFFF" stroke="#6AA960" stroke-width="2"/>
+<text x="1294" y="386" font-size="15" fill="#4E8A45" text-anchor="start" font-weight="700" class="mono" >MESSAGE</text>
+<text x="1440" y="387" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >user: “Please collect it today.”</text>
+<rect x="1278" y="410" width="544" height="44" rx="12" fill="#FFFFFF" stroke="#6AA960" stroke-width="2"/>
+<text x="1294" y="438" font-size="15" fill="#4E8A45" text-anchor="start" font-weight="700" class="mono" >MESSAGE</text>
+<text x="1440" y="439" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >calls retryMortgagePaymentNow</text>
+<rect x="1278" y="462" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
+<text x="1294" y="490" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.QUESTION</text>
+<text x="1440" y="491" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >toolConfirmation</text>
+<rect x="1278" y="514" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
+<text x="1294" y="542" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.STATUS</text>
+<text x="1440" y="543" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >IDLE · REQUIRES_ACTION</text>
+<rect x="1714" y="522" width="96" height="28" rx="14" fill="#F5BD14"/>
+<text x="1762" y="542" font-size="16" fill="#4A3B00" text-anchor="middle" font-weight="700" >parked</text>
+<line x1="1278" y1="578" x2="1822" y2="578" stroke="#3D7BF0" stroke-opacity="0.6" stroke-width="2.5" stroke-dasharray="8 7"/>
+<rect x="1345.0" y="564" width="410" height="28" fill="#F3F5EF"/>
+<text x="1550.0" y="585" font-size="18" fill="#4A7FE8" text-anchor="middle" font-weight="600" >process 1 exits   ·   process 2 resumes</text>
+<rect x="1278" y="602" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
+<text x="1294" y="630" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.ANSWER</text>
+<text x="1440" y="631" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >approver: allowed</text>
+<rect x="1278" y="654" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
+<text x="1294" y="682" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.STATUS</text>
+<text x="1440" y="683" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >RUNNING</text>
+<rect x="1278" y="706" width="544" height="44" rx="12" fill="#FFFFFF" stroke="#6AA960" stroke-width="2"/>
+<text x="1294" y="734" font-size="15" fill="#4E8A45" text-anchor="start" font-weight="700" class="mono" >MESSAGE</text>
+<text x="1440" y="735" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >tool: “Collected CHF 1450.00 …”</text>
+<rect x="1278" y="758" width="544" height="44" rx="12" fill="#FFFFFF" stroke="#6AA960" stroke-width="2"/>
+<text x="1294" y="786" font-size="15" fill="#4E8A45" text-anchor="start" font-weight="700" class="mono" >MESSAGE</text>
+<text x="1440" y="787" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >assistant: “Anna, I collected …”</text>
+<rect x="1278" y="810" width="544" height="44" rx="12" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
+<text x="1294" y="838" font-size="15" fill="#B8890A" text-anchor="start" font-weight="700" class="mono" >TURN.STATUS</text>
+<text x="1440" y="839" font-size="18" fill="#3A4A3A" text-anchor="start" font-weight="500" >IDLE · END_TURN</text>
+<path d="M1550.0 900 V946" stroke="#3D7BF0" stroke-width="4"/>
+<path d="M1385.0 950 V1042 A165.0 20 0 0 0 1715.0 1042 V950 Z" fill="#3D7BF0"/>
+<ellipse cx="1550.0" cy="950" rx="165.0" ry="20" fill="#6E9CF5"/>
+<text x="1550.0" y="1002" font-size="26" fill="#FFFFFF" text-anchor="middle" font-weight="700" >SessionRepository</text>
+<text x="1550.0" y="1036" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="400" >JDBC (H2 here) · Kafka · …</text>
 <text x="54" y="1106" font-size="22" fill="#4A7FE8" text-anchor="start" font-weight="600" >Process 1 · Process 2 · any instance:</text>
 <text x="54" y="1140" font-size="22" fill="#4A7FE8" text-anchor="start" font-weight="400" >a fresh harness each time. All it needs is the sessionId.</text>
-<rect x="1130" y="1086" width="26" height="26" rx="6" fill="#FFFFFF" stroke="#6AA960" stroke-width="2"/>
-<text x="1168" y="1107" font-size="19" fill="#4E8A45" text-anchor="start" font-weight="600" >MESSAGE: the conversation · Spring AI 2.1 session memory</text>
-<rect x="1130" y="1122" width="26" height="26" rx="6" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
-<text x="1168" y="1143" font-size="19" fill="#B8890A" text-anchor="start" font-weight="600" >TURN.*: the agent's state · Session Extensions</text>
+<rect x="1230" y="1086" width="26" height="26" rx="6" fill="#FFFFFF" stroke="#6AA960" stroke-width="2"/>
+<text x="1268" y="1107" font-size="19" fill="#4E8A45" text-anchor="start" font-weight="600" >MESSAGE: the conversation · Spring AI 2.1 session memory</text>
+<rect x="1230" y="1122" width="26" height="26" rx="6" fill="#FDF0C2" stroke="#F5BD14" stroke-width="2"/>
+<text x="1268" y="1143" font-size="19" fill="#B8890A" text-anchor="start" font-weight="600" >TURN.*: the agent's state · Session Extensions</text>
 </svg>
