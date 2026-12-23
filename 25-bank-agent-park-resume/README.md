@@ -32,7 +32,7 @@ the database by the JDBC session repository, so a second process can resume the 
   `@cyanheads/exchange-rates-mcp-server` (ECB reference rates). It needs the network, and the first start
   downloads the package.
 
-All dependencies are released versions from Maven Central: Spring AI 2.1.0, Spring AI Session Extensions 0.11.0
+All dependencies are released versions from Maven Central: Spring AI 2.1.1, Spring AI Session Extensions 0.11.0
 and Spring AI Agent Utils 0.14.0.
 
 ## Run
